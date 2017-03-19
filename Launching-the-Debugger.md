@@ -11,7 +11,7 @@ A typical launch.json for JANUS debugging looks like this:
             "username": "admin",
             "password": "${command.extension.vscode-janus-debug.askForPassword}",
             "principal": "",
-            "host": "127.0.1.1",
+            "host": "127.0.0.1",
             "applicationPort": 10019,
             "debuggerPort": 8089,
             "stopOnEntry": true,
@@ -20,7 +20,7 @@ A typical launch.json for JANUS debugging looks like this:
             "name": "Attach to Server",
             "request": "attach",
             "type": "janus",
-            "host": "localhost",
+            "host": "127.0.0.1",
             "debuggerPort": 8089,
         }
     ]
