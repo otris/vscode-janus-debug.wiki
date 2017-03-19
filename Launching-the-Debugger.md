@@ -31,4 +31,4 @@ The debugger extension communicates via two ports with a JANUS-based server appl
 
 ![Extension communicating with a server](https://github.com/otris/vscode-janus-debug/blob/master/img/debugger-ports-2.png)
 
-The "applicationPort" is the port used by the JANUS-server to communicate with its clients. Usually this is some port no. between `10000` and `10100` depending on the concrete application you are using. The "debuggerPort" is the port where the actual communication with the JS debug protocol is happening. By default this is `8089` but it can be configured to be any port you like.
+The "applicationPort" is the same port used by the JANUS-server to communicate with its clients. Usually this is some port no. between `10000` and `10100` depending on the concrete application you are using. The "debuggerPort" is the port where the actual communication via the JS debug protocol is happening. By default this is `8089` but it can be configured to be any port you like.
