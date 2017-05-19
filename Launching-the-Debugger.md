@@ -2,26 +2,39 @@
 A typical launch.json for JANUS debugging looks like this:
 ```json
 {
+    "version": "0.0.4",
     "configurations": [
         {
             "name": "Launch Script on Server",
             "request": "launch",
             "type": "janus",
-            "script": "${workspaceRoot}/main.js",
-            "username": "admin",
-            "password": "${command.extension.vscode-janus-debug.askForPassword}",
-            "principal": "",
-            "host": "127.0.0.1",
-            "applicationPort": 10019,
+            "script": "${workspaceRoot}/someScript.js",
+            "username": "dduck",
+            "password": "",
+            "principal": "duckburg",
+            "host": "localhost",
+            "applicationPort": 11000,
             "debuggerPort": 8089,
             "stopOnEntry": true,
+            "log": {
+                "fileName": "${workspaceRoot}/vscode-janus-debug-launch.log",
+                "logLevel": {
+                    "default": "Debug"
+                }
+            }
         },
         {
             "name": "Attach to Server",
             "request": "attach",
             "type": "janus",
-            "host": "127.0.0.1",
+            "host": "localhost",
             "debuggerPort": 8089,
+            "log": {
+                "fileName": "${workspaceRoot}/vscode-janus-debug-attach.log",
+                "logLevel": {
+                    "default": "Debug"
+                }
+            }
         }
     ]
 }
