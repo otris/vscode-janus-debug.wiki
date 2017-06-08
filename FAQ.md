@@ -1,0 +1,51 @@
+# Frequently Answered Questions
+
+
+## Debugger does not connect to the server: Can't switch to SSL
+
+When your debugger does not connect to the server and you see following lines in the server logs:
+
+```
+SSL Error: SSL Library error: error:1408F10B:SSL routines:SSL3_GET_RECORD:wrong version number
+Can't switch to SSL: 
+Illegal client refused (Meta client) from 
+```
+
+you need to change you server's SSL settings and turn off TLS when connecting.
+
+
+First, open the server's SSL config file in an editor. For instance, 
+
+```
+$ sudo vim /etc/privacyguard/privacyguard.ssl
+```
+
+```
+[server:datenschutz]
+acl	ACL
+
+[acl:ACL]
+::ffff:127.0.0.1 lev0
+::1 lev0
+::/0	levA
+
+[sec:levA]
+ssllevel	a
+dhparams	datenschutz.dhp
+
+[sec:lev0]
+ssllevel	0
+
+```
+
+To disable TLS altogether for any client IP address change line
+
+    ::/0 levA
+
+to
+
+    ::/0 lev0
+
+or better add a rule above that line for the particular IP address range you connect from. Remember that this change makes any client communicate with this server without any transport layer security. You should not do this in a production environment.
+
+Some more background on this topic in this issue: https://github.com/otris/node-sds/issues/11.
