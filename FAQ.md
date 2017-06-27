@@ -1,8 +1,8 @@
 # Frequently Answered Questions
 
 ## Table of contents
-* [Debugger does not connect to the server: Can't switch to SSL](https://github.com/otris/vscode-janus-debug/wiki/FAQ/_edit#debugger-does-not-connect-to-the-server-cant-switch-to-ssl)
-* [Why is there no code recommendation / IntelliSense?](https://github.com/otris/vscode-janus-debug/wiki/FAQ/_edit#why-is-there-no-code-recommendation--intellisense)
+* [Debugger does not connect to the server: Can't switch to SSL](https://github.com/otris/vscode-janus-debug/wiki/FAQ/#debugger-does-not-connect-to-the-server-cant-switch-to-ssl)
+* [Why is there no code recommendation / IntelliSense?](https://github.com/otris/vscode-janus-debug/wiki/FAQ/#why-is-there-no-code-recommendation--intellisense)
 
 ## Debugger does not connect to the server: Can't switch to SSL
 
