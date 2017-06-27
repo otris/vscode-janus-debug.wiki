@@ -1,5 +1,8 @@
 # Frequently Answered Questions
 
+## Table of contents
+* [Debugger does not connect to the server: Can't switch to SSL](https://github.com/otris/vscode-janus-debug/wiki/FAQ/_edit#debugger-does-not-connect-to-the-server-cant-switch-to-ssl)
+* [Why is there no code recommendation / IntelliSense?](https://github.com/otris/vscode-janus-debug/wiki/FAQ/_edit#why-is-there-no-code-recommendation--intellisense)
 
 ## Debugger does not connect to the server: Can't switch to SSL
 
@@ -49,3 +52,6 @@ to
 or better add a rule above that line for the particular IP address range you connect from. Remember that this change makes any client communicate with this server without any transport layer security. You should not do this in a production environment.
 
 Some more background on this topic in this issue: https://github.com/otris/node-sds/issues/11.
+
+## Why is there no code recommendation / IntelliSense?
+Code recommendation / IntelliSense Support
