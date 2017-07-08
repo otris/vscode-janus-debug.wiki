@@ -18,11 +18,13 @@ For now the extension doesn't provide automatic IntelliSense for Documents Scrip
 ### Final project structure
 ```
 Project folder
--> src
-  -> ... all your PortalScripting files
--> typings
-  -> portalScripting.d.ts
--> jsconfig.json
+.
+├── Project folder
+├── jsconfig.ts
+├── src
+│   └── ...all your PortalScripting files
+└── typings
+    └── portalScripting.d.ts
 ```
 
 ### Appendix
