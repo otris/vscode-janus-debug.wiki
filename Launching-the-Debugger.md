@@ -1,8 +1,25 @@
+## Getting Started
+To use the debugger, you must first open the folder containing the project you want to work on.
+
+The extension operates in two modes - it can launch a script on a JANUS-based server, or it can attach to an already running script. Just like when using the standard Node.js debugger, you configure these modes with a `.vscode/launch.json` file in the root directory of your project. You can [create this file manually](#launch.json), or VS Code will create one for you if you try to run your project, and it doesn't exist yet.
+
+## Configuration
+
+When your launch config is set up, you can debug your project! Pick a launch config from the dropdown on the Debug pane in VS Code. Press the green Play button or F5 to start.
+
+### Launch
+
+A launch config is an entry in `launch.json` with `"request": "launch"` and `"type": "janus"` set as properties. You must specify a file to launch on a JANUS-based server with the `"script"` property. This can be either an absolute path or a path using `${workspaceRoot}` (the folder open in VS Code).
+
+### Attach
+
+With a `"request": "attach"` property in your `launch.json` entry, you can attach VS Code to an already running script on a JANUS-based server. If you select this config and hit Play button or press F5 to start, you will be presented with a list of available scripts (those that are currently running, if any) to select from.
+
 ## launch.json
 A typical launch.json for JANUS debugging looks like this:
 ```json
 {
-    "version": "0.0.4",
+    "version": "0.0.8",
     "configurations": [
         {
             "name": "Launch Script on Server",
