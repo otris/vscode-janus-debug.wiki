@@ -3,7 +3,8 @@
 ## Table of contents
 * [Debugger does not connect to the server: Can't switch to SSL](#debugger-does-not-connect-to-the-server-cant-switch-to-ssl)
 * [Why is there no IntelliSense support?](#why-is-there-no-intellisense-support)
-* [I cannot create a launch.json for JANUS / DOCUMENTS]()
+* [I cannot create a launch.json for JANUS / DOCUMENTS](i-cannot-create-a-launchjson-for-janus--documents)
+* [How can I determine the DOCUMENTS version I installed?](#how-can-i-determine-the-documents-version-i-installed)
 
 ## Debugger does not connect to the server: Can't switch to SSL
 
@@ -58,7 +59,7 @@ Some more background on this topic in this issue: https://github.com/otris/node-
 There is. Code completion (also known as IntelliSense) support currently has to be configured manually for each project. (Don't worry. This is easy :smile:). See [this article](https://github.com/otris/vscode-janus-debug/wiki/IntelliSense-for-PortalScripting) for more info.
 
 ## I cannot create a launch.json for JANUS / DOCUMENTS
-You have the extension installed and hit
+You have the extension installed and hit F5 or toggle the little gear icon in the Debug pane but you still won't get a `launch.json` that contains the `"type": "janus"` property? This is intended by the VS Code authors. Try to close all open text documents (especially for JavaScript files) and try again. This time it should work.
 
 ## How can I determine the DOCUMENTS version I installed?
 
@@ -68,7 +69,7 @@ Navigate with explorer.exe to the DOCUMENTS installation path, usually `%Program
 ![Windows Explorer Details pane showing DOCUMENTS version](img/documents-version-windows.png)
 
 ### On Ubuntu
-Open a Terminal and type
+Open a terminal and type
 ```
 $ dpkg -s documents5-mysql | grep Version
 ```
@@ -79,5 +80,3 @@ Open a terminal and type
 ```
 $ yum info documents5-mysql
 ```
-
-
