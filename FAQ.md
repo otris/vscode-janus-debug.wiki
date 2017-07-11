@@ -53,5 +53,5 @@ or better add a rule above that line for the particular IP address range you con
 
 Some more background on this topic in this issue: https://github.com/otris/node-sds/issues/11.
 
-## Why is there no code recommendation / IntelliSense?
-Code recommendation / IntelliSense Support currently has to be configured manually. See [this article](https://github.com/otris/vscode-janus-debug/wiki/IntelliSense-for-PortalScripting)
+## Why is there no IntelliSense support?
+There is. Code completion (also known as IntelliSense) support currently has to be configured manually for each project. (Don't worry. This is easy :smile:). See [this article](https://github.com/otris/vscode-janus-debug/wiki/IntelliSense-for-PortalScripting) for more info.
