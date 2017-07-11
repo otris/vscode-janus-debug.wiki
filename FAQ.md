@@ -1,8 +1,9 @@
 # Frequently Answered Questions
 
 ## Table of contents
-* [Debugger does not connect to the server: Can't switch to SSL](https://github.com/otris/vscode-janus-debug/wiki/FAQ/#debugger-does-not-connect-to-the-server-cant-switch-to-ssl)
-* [Why is there no code recommendation / IntelliSense?](https://github.com/otris/vscode-janus-debug/wiki/FAQ/#why-is-there-no-code-recommendation--intellisense)
+* [Debugger does not connect to the server: Can't switch to SSL](#debugger-does-not-connect-to-the-server-cant-switch-to-ssl)
+* [Why is there no IntelliSense support?](#why-is-there-no-intellisense-support)
+* [I cannot create a launch.json for JANUS / DOCUMENTS]()
 
 ## Debugger does not connect to the server: Can't switch to SSL
 
@@ -55,3 +56,28 @@ Some more background on this topic in this issue: https://github.com/otris/node-
 
 ## Why is there no IntelliSense support?
 There is. Code completion (also known as IntelliSense) support currently has to be configured manually for each project. (Don't worry. This is easy :smile:). See [this article](https://github.com/otris/vscode-janus-debug/wiki/IntelliSense-for-PortalScripting) for more info.
+
+## I cannot create a launch.json for JANUS / DOCUMENTS
+You have the extension installed and hit 
+
+## How can I determine the DOCUMENTS version I installed?
+
+### On Windows
+Navigate with explorer.exe to the DOCUMENTS installation path, usually `%ProgramFiles%\Documents5\server`, and search for the server executable `DOCUMENTSServer.exe`. Right click it and navigate to the "Details" pane. It shows you the exact version number under "Product version".
+
+
+
+### On Ubuntu
+Open a Terminal and type
+```
+$ dpkg -s documents5-mysql | grep Version
+```
+
+### On CentOS 7
+
+Open a terminal and type
+```
+$ yum info documents5-mysql
+```
+
+
