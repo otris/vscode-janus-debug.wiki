@@ -11,14 +11,14 @@ When your debugger does not connect to the server and you see following lines in
 
 ```
 SSL Error: SSL Library error: error:1408F10B:SSL routines:SSL3_GET_RECORD:wrong version number
-Can't switch to SSL: 
-Illegal client refused (Meta client) from 
+Can't switch to SSL:
+Illegal client refused (Meta client) from
 ```
 
 you need to change you server's SSL settings and turn off TLS when connecting.
 
 
-First, open the server's SSL config file in an editor. For instance, 
+First, open the server's SSL config file in an editor. For instance,
 
 ```
 $ sudo vim /etc/privacyguard/privacyguard.ssl
@@ -58,14 +58,14 @@ Some more background on this topic in this issue: https://github.com/otris/node-
 There is. Code completion (also known as IntelliSense) support currently has to be configured manually for each project. (Don't worry. This is easy :smile:). See [this article](https://github.com/otris/vscode-janus-debug/wiki/IntelliSense-for-PortalScripting) for more info.
 
 ## I cannot create a launch.json for JANUS / DOCUMENTS
-You have the extension installed and hit 
+You have the extension installed and hit
 
 ## How can I determine the DOCUMENTS version I installed?
 
 ### On Windows
 Navigate with explorer.exe to the DOCUMENTS installation path, usually `%ProgramFiles%\Documents5\server`, and search for the server executable `DOCUMENTSServer.exe`. Right click it and navigate to the "Details" pane. It shows you the exact version number under "Product version".
 
-
+![Windows Explorer Details pane showing DOCUMENTS version](img/documents-version-windows.png)
 
 ### On Ubuntu
 Open a Terminal and type
