@@ -3,7 +3,7 @@
 ## Table of contents
 * [Debugger does not connect to the server: Can't switch to SSL](#debugger-does-not-connect-to-the-server-cant-switch-to-ssl)
 * [Why is there no IntelliSense support?](#why-is-there-no-intellisense-support)
-* [I cannot create a launch.json for JANUS / DOCUMENTS](i-cannot-create-a-launchjson-for-janus--documents)
+* [I cannot create a launch.json for JANUS / DOCUMENTS](#i-cannot-create-a-launchjson-for-janus--documents)
 * [How can I determine the DOCUMENTS version I installed?](#how-can-i-determine-the-documents-version-i-installed)
 
 ## Debugger does not connect to the server: Can't switch to SSL
