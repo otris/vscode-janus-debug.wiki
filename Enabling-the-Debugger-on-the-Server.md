@@ -13,7 +13,8 @@ $ sudo -i
 ```  
 Then, add the two lines to your documents.ini:  
 ```
-# echo 'JSDebugger yes' >> /etc/documents5/documents.ini && echo 'JSDebuggerPort 8089' >> /etc/documents5/documents.ini
+# echo 'JSDebugger yes' >> /etc/documents5/documents.ini && \
+  echo 'JSDebuggerPort 8089' >> /etc/documents5/documents.ini
 ```  
 Check which ports are open:  
 ```
