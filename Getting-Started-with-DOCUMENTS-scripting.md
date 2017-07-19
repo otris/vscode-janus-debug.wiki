@@ -4,6 +4,8 @@
 3. Click the **Install** button and after istall the **Reload** button.
 4. For detailed information see [Browse and install extensions](https://code.visualstudio.com/docs/editor/extension-gallery#_browse-and-install-extensions)
 
+![Installing the extension](img/InstallExtension.png)
+
 ## First Steps
 1. Open VS Code and select **File > Open Folder...** to open your project folder where you want to store your scripts.
 2. If your project is empty, there are two ways for downloading all scripts from the DOCUMENTS server.
