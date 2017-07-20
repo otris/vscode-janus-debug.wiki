@@ -14,5 +14,7 @@
     - Create a new subfolder, right click on that subfolder and select **Download Scripts To Folder**.
     - Select **View > Command Palette...**, type 'DOCUMENTS' into the Selection box and select **Download Scripts To Folder**.
 3. Now you can **Upload**, **Download**, **Run** and **Compare** **scripts** by selecting the corresponding entry in the context menu of a script.
-4. If you change a `.js` file and save the file, VS Code will ask you to upload the file. You can switch this off, by setting the flag `vscode-janus-debug.uploadOnSave` in `settings.json` to `false`.
-5. If you want the extension to check on every upload if the script has been changed on the server, you can insert the name of the script into the `conflictMode` list in `settings.json`.
+
+- The first time the Extension connects to the server, a dialogue will appear and ask for all required login credentials. When typing a username except 'admin', it must be followed by a dot and the principal, like 'username.principal'.
+- If you change a `.js` file and save the file, VS Code will ask you to upload the file. You can switch this off, by selecting the last entry 'Never upload automatically'.
+- If you want the extension to check on every upload, if the script has been changed on the server, you can insert the name of the script (without `.js`) into the `conflictMode` list in `settings.json`.
