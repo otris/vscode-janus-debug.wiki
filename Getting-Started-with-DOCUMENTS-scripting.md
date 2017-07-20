@@ -5,7 +5,7 @@
 4. For detailed information see [Browse and install extensions](https://code.visualstudio.com/docs/editor/extension-gallery#_browse-and-install-extensions)
 
 
-![](img/InstallExtension.PNG)
+![](img/InstallExtension.png)
 
 
 ## First Steps
