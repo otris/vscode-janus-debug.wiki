@@ -6,6 +6,7 @@
 
 
 ![](img/InstallExtension.png)
+![](img/documents-version-windows.png)
 
 
 ## First Steps
