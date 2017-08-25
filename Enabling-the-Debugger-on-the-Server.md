@@ -1,3 +1,5 @@
+**Disclaimer: To be able to use the debugger you must use at least DOCUMENTS 5.0c**
+
 ## Configuration
 To enable the debugger on the server, add this line to your .ini-file:  
 `JSDebugger yes`  
