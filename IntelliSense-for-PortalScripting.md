@@ -1,4 +1,3 @@
-# IntelliSense for PortalScripting
 
 ## Table of contents
 * [Get portalScripting typings and configure project](#jsconfig-json)
