@@ -1,3 +1,11 @@
+# IntelliSense for PortalScripting
+
+## Table of contents
+* [Get portalScripting typings and configure project](#jsconfig-json)
+* [Improve IntelliSense by using JSDoc](#intelli-sense-js-doc)
+
+## Get PortalScripting typings and configure project
+
 For now the extension doesn't provide automatic IntelliSense for Documents Scripting. But you can enable it on your own:
 
 1. Get the typings definition from here: https://github.com/otris/vscode-janus-debug/tree/master/portalscript/typings
@@ -5,7 +13,7 @@ For now the extension doesn't provide automatic IntelliSense for Documents Scrip
 3. If your project root folder does not contain the file `jsconfig.json`, **create it**.
 4. Add this to your `jsconfig.json`:
 
-## jsconfig.json
+
 ```
 {
     "compilerOptions": {
@@ -34,6 +42,40 @@ Project folder
 ### Hints for jsconfig.json
 * If you use a different folder structure than the one shown below you need to change the include paths accordingly.
 * The entry `"noLib": true` excludes the default library (`lib.d.ts`) from the project. This is important because e.g. `class File` exists in `portalScripting.d.ts` and in `lib.d.ts`.
+* See **[this](https://code.visualstudio.com/docs/languages/jsconfig)** article, which explains what `jsconfig.json` does!
 
-### Appendix
-I recommend reading **[this](https://code.visualstudio.com/docs/languages/jsconfig)** article, which explains what `jsconfig.json` does!
+
+
+## Improve IntelliSense by using JSDoc
+
+If you created the `fileTypes.d.ts` by executing **Get fileTypes.d.ts**, you can get IntelliSense for the file types just by using the `context.createFile` function. 
+
+```
+var docFile = context.createFile('FileType1');
+```
+
+After using this function `docFile` will be of type `FileType1` and the field names will be suggested.
+
+
+If you insert the parameter for `createFile` you may have to type `Ctrl + Space` to get the suggestions of valid file type names.
+
+![Ctrl + Space](img/contextCreateFile.png)
+
+
+Another way to get IntelliSense for a DocFile object is adding JSDoc comments to your DocFile objects. You will need this, if you get the file type object by using `context.file`.
+
+```
+/**
+ * @type {FileType1}
+ */
+var docFile = context.file;
+```
+
+If you write a function with parameter from type DocFile, you should also add a JSDoc comment to the function. Then you will get IntelliSense for the file type inside the function.
+
+```
+/**
+ * @param {Filetype1} docFile 
+ */
+function myFunction(docFile);
+```
