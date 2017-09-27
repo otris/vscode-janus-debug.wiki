@@ -2,6 +2,7 @@
 ## Table of contents
 * [Get portalScripting typings and configure project](#get-portalscripting-typings-and-configure-project)
 * [Improve IntelliSense by using JSDoc](#improve-intellisense-by-using-jsdoc)
+* [TS-Check for JavaScript files]()
 
 ## Get PortalScripting typings and configure project
 
@@ -79,6 +80,6 @@ If you write a function with parameter from type DocFile, you should also add a 
 function myFunction(docFile);
 ```
 
-### //@ts-check
+## TS-Check for JavaScript files
 
 Add `//@ts-check` at the top of your JavaScript file to get optional JavaScript checking.
