@@ -31,9 +31,9 @@ Project folder
     └── portalScripting.d.ts
 ```
 
-### Hints
+### Hints for jsconfig.json
 * If you use a different folder structure than the one shown below you need to change the include paths accordingly.
-* The entry `"noLib": true` excludes the default library (`lib.d.ts`) from the project. This is important because e.g. `class File` exists in `PortalScripting.d.ts` and in `lib.d.ts`.
+* The entry `"noLib": true` excludes the default library (`lib.d.ts`) from the project. This is important because e.g. `class File` exists in `portalScripting.d.ts` and in `lib.d.ts`.
 
 ### Appendix
 I recommend reading **[this](https://code.visualstudio.com/docs/languages/jsconfig)** article, which explains what `jsconfig.json` does!
