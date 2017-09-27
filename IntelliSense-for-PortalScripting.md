@@ -5,7 +5,7 @@ For now the extension doesn't provide automatic IntelliSense for Documents Scrip
 3. If your project root folder does not contain the file `jsconfig.json`, **create it**.
 4. Add this to your `jsconfig.json`:
 
-### jsconfig.json
+## jsconfig.json
 ```
 {
     "compilerOptions": {
