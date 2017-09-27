@@ -78,3 +78,7 @@ If you write a function with parameter from type DocFile, you should also add a 
  */
 function myFunction(docFile);
 ```
+
+### //@ts-check
+
+Add //@ts-check at the top of your JavaScript file to get optional JavaScript checking.
