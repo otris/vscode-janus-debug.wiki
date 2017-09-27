@@ -1,7 +1,7 @@
 
 ## Table of contents
-* [Get portalScripting typings and configure project](#jsconfig-json)
-* [Improve IntelliSense by using JSDoc](#intelli-sense-js-doc)
+* [Get portalScripting typings and configure project](#Get-portalScripting-typings-and-configure-project)
+* [Improve IntelliSense by using JSDoc](#Improve-IntelliSense-by-using-JSDoc)
 
 ## Get PortalScripting typings and configure project
 
