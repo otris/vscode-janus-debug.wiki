@@ -2,7 +2,7 @@
 ## Table of contents
 * [Get portalScripting typings and configure project](#get-portalscripting-typings-and-configure-project)
 * [Improve IntelliSense by using JSDoc](#improve-intellisense-by-using-jsdoc)
-* [TS-Check for JavaScript files]()
+* [TS-Check for JavaScript files](ts-check-for-javascript-files)
 
 ## Get PortalScripting typings and configure project
 
