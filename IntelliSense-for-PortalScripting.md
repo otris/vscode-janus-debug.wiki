@@ -1,6 +1,7 @@
 
 ## Table of contents
 * [Get portalScripting typings and configure project](#get-portalscripting-typings-and-configure-project)
+* [lib.d.ts](#lib-d-ts)
 * [Improve IntelliSense by using JSDoc](#improve-intellisense-by-using-jsdoc)
 * [TS-Check for JavaScript files](#ts-check-for-javascript-files)
 
@@ -16,10 +17,6 @@ For now the extension doesn't provide automatic IntelliSense for Documents Scrip
 
 ```
 {
-    "compilerOptions": {
-        "noLib": true
-    },
-
     "include": [
         "src/**/*",
 	"typings/**/*"
@@ -41,8 +38,17 @@ Project folder
 
 ### Hints for jsconfig.json
 * If you use a different folder structure than the one shown below you need to change the include paths accordingly.
-* The entry `"noLib": true` excludes the default library (`lib.d.ts`) from the project. This is important because e.g. `class File` exists in `portalScripting.d.ts` and in `lib.d.ts`.
 * See **[this](https://code.visualstudio.com/docs/languages/jsconfig)** article, which explains what `jsconfig.json` does!
+
+## lib.d.ts
+
+```
+    "compilerOptions": {
+        "noLib": true
+    },
+```
+
+The entry `"noLib": true` excludes the default library (`lib.d.ts`) from the project. This is important because e.g. `class File` exists in `portalScripting.d.ts` and in `lib.d.ts`.
 
 
 
