@@ -37,18 +37,30 @@ Project folder
 ```
 
 ### Hints for jsconfig.json
-* If you use a different folder structure than the one shown below you need to change the include paths accordingly.
+* If you use a different folder structure than the one shown here you need to change the include paths accordingly.
 * See **[this](https://code.visualstudio.com/docs/languages/jsconfig)** article, which explains what `jsconfig.json` does!
 
 ## lib.d.ts
+
+In VS Code on default the declaration file `lib.d.ts` is loaded. This is very helpful, because thus you will get IntelliSense for TypeScript and JavaScript on default. The disadvantage of this file is, that it contains _variable_ declarations and _interfaces_ that some people would like to overwrite in their projects with their own `d.ts` files. Unfortunately it's not possible to overwrite them in a `d.ts` file, they only can be extended.
+
+A variable that we would like to overwrite with our `portalScripting.d.ts` is the variable `File`. This variable is declared in `lib.d.ts` and there it uses another constructor than our class `File` in portalScrpting.
+
+We cannot overwrite the variable. But in `jsconfig.json` it's possible to set the order of the loaded files.
+The entry `"noLib": true` excludes the default library (`lib.d.ts`) from the project. After it's excluded, it is possible to include it after the `portalScripting.d.ts`.
+
 
 ```
     "compilerOptions": {
         "noLib": true
     },
+    "include": [
+	"typings/portalScripting.d.ts",
+        "path/to/lib.d.ts",
+        // ...
+    ]
 ```
 
-The entry `"noLib": true` excludes the default library (`lib.d.ts`) from the project. This is important because e.g. `class File` exists in `portalScripting.d.ts` and in `lib.d.ts`.
 
 
 
