@@ -84,9 +84,10 @@ Add `//@ts-check` at the top of your JavaScript file to get optional JavaScript 
 
 In VS Code on default the declaration file `lib.d.ts` is loaded to get you IntelliSense for TypeScript and JavaScript on default. The disadvantage of the `lib.d.ts` is, that it contains _variable_ declarations and _interfaces_ that some people would like to overwrite in their projects with their own `d.ts` files. Unfortunately it's not possible to overwrite them in a `d.ts` file, they only can be extended.
 
-A variable that should be overwritten in `portalScripting.d.ts` is the variable `File`. This variable is declared in `lib.d.ts` and there it uses another constructor than our class `File` in portalScrpting.
+A variable that should be overwritten in `portalScripting.d.ts` is the variable `File`. This variable is declared in `lib.d.ts`, but there another constructor is used than in class `File` in portalScrpting.
 
-We cannot overwrite the variable. But in `jsconfig.json` it's possible to set the order of the loaded files.
+Extending the interface and merging the variable will give us IntelliSense for both `File` variables. We cannot overwrite the members of the `File` variable in `lib.d.ts` even though we can not use them. However, in `jsconfig.json` it's possible to set the order of the loaded files.
+
 The entry `"noLib": true` excludes the default library (`lib.d.ts`) from the project. After it's excluded, it is possible to include it after the `portalScripting.d.ts`.
 
 
