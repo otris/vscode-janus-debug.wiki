@@ -86,7 +86,7 @@ In VS Code on default the declaration file `lib.d.ts` is loaded to get you Intel
 
 One variable in `lib.d.ts that should be overwritten by `portalScripting.d.ts` is the variable `File`. This variable is declared in `lib.d.ts`, but there another constructor is used than in class `File` in portalScrpting.
 
-Extending the interface and merging the variable will give us IntelliSense for both `File` variables. We cannot overwrite the members of the `File` variable in `lib.d.ts` even though we can not use them. However, in `jsconfig.json` it's possible to set the order of the loaded files.
+Extending the interface and merging the variable will give us IntelliSense for both `File` variables. We cannot overwrite the members of the `File` variable in `lib.d.ts` even though we cannot use them. However, in `jsconfig.json` it's possible to set the order of the loaded `d.ts` files.
 
 The entry `"noLib": true` excludes the default library (`lib.d.ts`) from the project. After it's excluded, it is possible to include it after the `portalScripting.d.ts`.
 
