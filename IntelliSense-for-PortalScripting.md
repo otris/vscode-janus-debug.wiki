@@ -1,7 +1,7 @@
 
 ## Table of contents
 * [Get portalScripting typings and configure project](#get-portalscripting-typings-and-configure-project)
-* [lib.d.ts](#lib-d-ts)
+* [lib.d.ts](#libdts)
 * [Improve IntelliSense by using JSDoc](#improve-intellisense-by-using-jsdoc)
 * [TS-Check for JavaScript files](#ts-check-for-javascript-files)
 
