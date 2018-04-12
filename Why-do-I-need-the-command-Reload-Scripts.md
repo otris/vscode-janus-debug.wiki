@@ -4,3 +4,4 @@ But if you work in a project that contains only a set of all scripts on the serv
 
 **Example:**
 
+![Project](img/reload-scripts.png)
