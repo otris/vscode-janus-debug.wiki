@@ -5,3 +5,5 @@ But if you work in a project that contains only a set of all scripts on the serv
 **Example:**
 
 <img src="https://raw.githubusercontent.com/wiki/otris/vscode-janus-debug/img/reload-scripts.png" width="500">
+
+If you call **Reload Scripts** on folder src in this example. The scripts `portalScript1.js`, `portalScript2.js` and `portalScript3.js` will be downloaded.
