@@ -10,11 +10,11 @@ In the next sections the feature is described depending on the commands.
 * **Note:** The extension will not delete scripts in your project. That means, if a script is downloaded to a folder named `myCategory1.cat` and after that, the script is assigned to category `myCategory2` on server, the script will not be deleted from `myCategory1.cat` after the next download.
 
 ## Download Script
-* If this command is executed on a script in the project, nothing will be changed.
+* If this command is executed on a script in the project, the folder structure won't be changed.
 * If this command is executed on a folder, the behaviour will be exactly the same as on **Download All Scripts** command.
 
 ## Reload Scripts
-* Nothing will be changed. The extension just reloads all scripts that are found inside the folder and all subfolders.
+* Folder structure won't be be changed. The extension just downloads all scripts again, that are found inside the folder and all subfolders.
 
 ## Upload Script / Upload Scripts from Folder
 * If the uploaded script is inside a usual folder, the script will be uploaded on server and will not be assigned to a category. If it was assigned to a category before, the category will be removed.
