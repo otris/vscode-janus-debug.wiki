@@ -1,64 +1,79 @@
 ## Getting Started
-To use the debugger, you must first open the folder containing the project you want to work on.
 
-The extension operates in two modes - it can launch a script on a JANUS-based server, or it can attach to an already running script. Just like when using the standard Node.js debugger, you configure these modes with a `.vscode/launch.json` file in the root directory of your project. You can [create this file manually](#launch.json), or VS Code will create one for you if you try to run your project, and it doesn't exist yet.
+The debugger operates in two modes, it can [launch](#launch) a script or [attach](#attach) to a script. You configure these modes with a `.vscode/launch.json` file in the root directory of your project.  You can [create this file manually](#launch-json), or VS Code will create one for you if it doesn't exist yet ([see here](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations)).
 
-## Configuration
-
-When your launch config is set up, you can debug your project! Pick a launch config from the dropdown on the Debug pane in VS Code. Press the green Play button or F5 to start.
 
 ### Launch
 
-A launch config is an entry in `launch.json` with `"request": "launch"` and `"type": "janus"` set as properties. You must specify a file to launch on a JANUS-based server with the `"script"` property. This can be either an absolute path or a path using `${workspaceRoot}` (the folder open in VS Code).
+Simply execute the command **Upload and Debug Script** on an open script in editor.
 
 ### Attach
 
-With a `"request": "attach"` property in your `launch.json` entry, you can attach VS Code to an already running script on a JANUS-based server. If you select this config and hit Play button or press F5 to start, you will be presented with a list of available scripts (those that are currently running, if any) to select from.
+Set the following statement somewhere in the script that you want to debug:
+```
+debugger;
+```
+Then upload and run the script using the [commands of the extension](https://github.com/otris/vscode-janus-debug/blob/master/README.md#commands). The script will be started and then it will be stopped at the `debugger;` statement. Now you can choose **Attach to Server** in the drop down menu to the right of the green **Start Debugging** button [see here](https://code.visualstudio.com/docs/editor/debugging). The debugger will attach and the script is still stopped at the `debugger;` statement.
 
 ## launch.json
+
 A typical launch.json for JANUS debugging looks like this:
 ```json
 {
-    "version": "0.0.8",
-    "configurations": [
-        {
-            "name": "Launch Script on Server",
-            "request": "launch",
-            "type": "janus",
-            "script": "${workspaceRoot}/someScript.js",
-            "username": "dduck",
-            "password": "",
-            "principal": "duckburg",
-            "host": "localhost",
-            "applicationPort": 11000,
-            "debuggerPort": 8089,
-            "stopOnEntry": true,
-            "log": {
-                "fileName": "${workspaceRoot}/vscode-janus-debug-launch.log",
-                "logLevel": {
-                    "default": "Debug"
-                }
-            }
-        },
-        {
-            "name": "Attach to Server",
-            "request": "attach",
-            "type": "janus",
-            "host": "localhost",
-            "debuggerPort": 8089,
-            "log": {
-                "fileName": "${workspaceRoot}/vscode-janus-debug-attach.log",
-                "logLevel": {
-                    "default": "Debug"
-                }
-            }
+  "version": "0.0.42",
+  "configurations": [
+    {
+      "name": "Launch Script on Server",
+      "request": "launch",
+      "type": "janus",
+      "script": "",
+      "username": "admin",
+      "password": "",
+      "principal": "relations",
+      "host": "localhost",
+      "applicationPort": 11000,
+      "debuggerPort": 8089,
+      "currentConfiguration": true,
+      "stopOnEntry": true,
+      "log": {
+      "fileName": "${workspaceRoot}/vscode-janus-debug-launch.log",
+      "logLevel": {
+        "default": "Debug"
+      }
+    },
+    "timeout": 6000
+    },
+    {
+      "name": "Attach to Server",
+      "request": "attach",
+      "type": "janus",
+      "host": "localhost",
+      "debuggerPort": 8089,
+      "log": {
+        "fileName": "${workspaceRoot}/vscode-janus-debug-attach.log",
+        "logLevel": {
+          "default": "Debug"
         }
-    ]
+      },
+      "timeout": 6000
+    }
+  ]
 }
 ```
 
-The debugger extension communicates via two ports with a JANUS-based server application: The "applicationPort" and the "debuggerPort". Following picture illustrates this:
+## Hints
+
+Always upload your script if you changed it in filesystem, or download it, if you changed it in DOCUMENTS Manager.
+
+## Known Behaviour Issue
+
+If you step with the debugger through a `try` block and an exception is thrown inside this block, the debugger jumps to the last line of the `try` block and only after that it changes into the `catch` block. Anyway, the last line of your `try` block is not executed in that case. It just looks like that. So don't be confused. This will be fixed.
+
+
+## Communication Ports
+
+The debugger extension communicates via two ports with the DOCUMENTS server: The "applicationPort" and the "debuggerPort". Following picture illustrates this:
 
 ![Extension communicating with a server](https://github.com/otris/vscode-janus-debug/blob/master/img/debugger-ports-2.png)
 
-The "applicationPort" is the same port used by the JANUS-server to communicate with its clients. Usually this is some port no. between `10000` and `10100` depending on the concrete application you are using. The "debuggerPort" is the port where the actual communication via the JS debug protocol is happening. By default this is `8089` but it can be configured to be any port you like.
+The "applicationPort" is the same port used by a JANUS-server to communicate with its clients. Usually this is some port number between `10000` and `10100` depending on the concrete application you are using. The "debuggerPort" is the port where the actual communication via the JS debug protocol is happening. By default this is `8089` but it can be configured to be any port you like.
