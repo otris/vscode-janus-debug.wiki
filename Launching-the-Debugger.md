@@ -67,7 +67,7 @@ Always upload your script if you changed it in filesystem, or download it, if yo
 
 ## Known Behaviour Issue
 
-If you step with the debugger through a `try` block and an exception is thrown inside this block, the debugger jumps to the last line of the `try` block and only after that it changes into the `catch` block. Anyway, the last line of your `try` block is not executed in that case. It just looks like that. So don't be confused. This will be fixed.
+In some cases, when you step with the debugger through or over a `try` or `if` block and the block actually should not be executed (because of an exception inside the `try` block or the if- condition is false), the debugger unexpectedly jumps to the last line of this block before going on the expected way. However, this last line is not really executed in that case. It just looks like that. So don't be confused. This will be fixed.
 
 
 ## Communication Ports
