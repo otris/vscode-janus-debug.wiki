@@ -67,7 +67,7 @@ Always upload your script if you changed it in filesystem, or download it, if yo
 
 ## Require
 
-For now the debugger tells you that it cant't find the sources. This will be resolved.
+For now the debugger tells you that it cant't find the sources when you try to step inside a function that is required from another script. This will be resolved.
 
 ## Known Behaviour Issue
 
