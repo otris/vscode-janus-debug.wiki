@@ -65,6 +65,10 @@ A typical launch.json for JANUS debugging looks like this:
 
 Always upload your script if you changed it in filesystem, or download it, if you changed it in DOCUMENTS Manager.
 
+## Require
+
+For now the debugger tells you that it cant't find the sources. This will be resolved.
+
 ## Known Behaviour Issue
 
 In some cases, when you step with the debugger through or over a `try` or `if` block and the block actually should not be executed (because of an exception inside the `try` block or the if- condition is false), the debugger unexpectedly jumps to the last line of this block before going on the expected way. However, this last line is not really executed in that case. It just looks like that. So don't be confused. This will be fixed.
