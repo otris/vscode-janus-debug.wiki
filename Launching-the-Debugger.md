@@ -65,9 +65,9 @@ A typical launch.json for JANUS debugging looks like this:
 
 Always upload your script if you changed it in filesystem, or download it, if you changed it in DOCUMENTS Manager.
 
-## Require
+## require('portalScript')
 
-For now the debugger tells you that it cant't find the sources when you try to step inside a function that is imported using the new `require` feature in portal scripting. This will be resolved.
+For now the debugger tells you that it cant't find the sources when you try to debug a script that is imported using the `require(...)` feature in portal scripting. This will be resolved.
 
 ## Known Behaviour Issue
 
