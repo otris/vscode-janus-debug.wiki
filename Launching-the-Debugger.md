@@ -1,3 +1,5 @@
+See also the [debugger features](https://github.com/otris/vscode-janus-debug#debugger) in README.
+
 ## Getting Started
 
 The debugger operates in two modes, it can [launch](#launch) a script or [attach](#attach) to a script. You configure these modes with a `.vscode/launch.json` file in the root directory of your project.  You can [create this file manually](#launch-json), or VS Code will create one for you if it doesn't exist yet ([see here](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations)).
