@@ -71,12 +71,13 @@ Always upload your script if you changed it in filesystem, or download it, if yo
 
 Successfully tested:
 * **Next**
-* **Step-In**
+* **Step-In** (except arrow functions)
 * **Continue**
 * **Breakpoints**
 
 Not working:
 * **Step-Out** behaves like **Continue** at the moment.
+* **Step-In** arrow functions
 
 ## require('portalScript')
 
