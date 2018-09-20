@@ -69,9 +69,14 @@ Always upload your script if you changed it in filesystem, or download it, if yo
 
 ## Commands
 
-**Next**, **Step-In**, **Continue** and **Breakpoints** are tested.
+Successfully tested:
+* **Next**
+* **Step-In**
+* **Continue**
+* **Breakpoints**
 
-**Step-Out** behaves like **Continue** at the moment.
+Not working:
+* **Step-Out** behaves like **Continue** at the moment.
 
 ## require('portalScript')
 
