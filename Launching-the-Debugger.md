@@ -83,9 +83,22 @@ Not working:
 
 For now the debugger tells you that it cant't find the sources when you try to debug a script that is loaded using the `require(...)` statement in portal scripting. This will be resolved.
 
-## Known Behaviour Issue
+## Step through try/if blocks
 
-In some cases, when you step with the debugger through or over a `try` or `if` block and the block actually should not be executed (because of an exception inside the `try` block or the if- condition is false), the debugger unexpectedly jumps to the last line of this block before going on the expected way. However, this last line is not really executed in that case. It just looks like that. So don't be confused. This will be fixed.
+try/if-example:
+```
+try {
+  ...
+  ...
+  if(false) {
+    ...
+    ...
+    var lastLine = 0; // last line of if block AND last line of try block
+  }
+} ...
+```
+
+When you step with the debugger through the try/if-example, the if-block should not be executed because the condition is false. But the debugger jumps to the last line of the try block `var lastLine = 0 // ...` for one step and then it continues the expected way. However, this last line is not really executed in that case. It just looks like that. So don't be confused. This will be fixed.
 
 
 ## Communication Ports
