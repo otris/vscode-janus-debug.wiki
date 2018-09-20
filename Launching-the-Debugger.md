@@ -98,7 +98,11 @@ try {
 } ...
 ```
 
-When you step with the debugger through the try/if-example, the if-block should not be executed because the condition is false. But the debugger jumps to the last line of the try block `var lastLine = 0 // ...` for one step and then it continues the expected way. However, this last line is not really executed in that case. It just looks like that. So don't be confused. This will be fixed.
+When you step with the debugger through the try/if-example, the if-block should not be executed because the condition is false. But the debugger jumps to the last line of the try block
+```
+var lastLine = 0 // ...
+```
+for one step and then it continues the expected way. However, this last line is not really executed in that case. It just looks like that. So don't be confused. This will be fixed.
 
 
 ## Communication Ports
