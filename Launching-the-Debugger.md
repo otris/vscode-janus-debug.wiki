@@ -63,6 +63,10 @@ A typical launch.json for JANUS debugging looks like this:
 }
 ```
 
+## Encrypted scripts
+
+If you want to launch or attach to a script, the script must be decrypted on server. Imported scripts can be encrypted, as long as you don't want to step into them.
+
 ## Hints
 
 Always upload your script if you changed it in filesystem, or download it, if you changed it in DOCUMENTS Manager.
