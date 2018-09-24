@@ -63,13 +63,22 @@ A typical launch.json for JANUS debugging looks like this:
 }
 ```
 
-## Do not mix the two modes (attach and launch) when scripts are running
+## Do not mix attach and launch when scripts are running
 
 If you are not sure, if scripts are still running on your server, simply execute **Attach** and then **Conitinue** until the debugger tells you that `no context found to attach to`! If you get this message, there is no running script and you can start debugging using the mode of your choice.
 
 ## Encrypted scripts
 
-If you want to launch or attach to a script, the script must be decrypted on server. Imported scripts can be encrypted, as long as you don't want to step into them.
+If you want to launch a script, the script must be decrypted on server. Imported scripts can be encrypted, as long as you don't want to step into them.
+
+If you used **Upload and Debug Script** for an encrypted script, you will probably have to restart VS Code (but not the server). This will be fixed soon.
+
+So it is recommended to simply set this flag in your settings for now:
+```
+"vscode-janus-debug.encryptionOnUpload": "never"
+```
+
+Attach should work for encrypted scripts.
 
 ## Hints
 
