@@ -82,10 +82,6 @@ So it is recommended to simply set this flag in your settings for now:
 
 Attach should work for encrypted scripts.
 
-## Hints
-
-Always upload your script if you changed it in filesystem, or download it, if you changed it in DOCUMENTS Manager.
-
 ## Commands
 
 Successfully tested:
@@ -123,6 +119,10 @@ var lastLine = 0 // ...
 ```
 for one step and then it continues the expected way. However, this last line is not really executed in that case. It just looks like that. So don't be confused. This will be fixed.
 
+## Hints
+
+* Always upload your script if you changed it in filesystem, or download it, if you changed it in DOCUMENTS Manager.
+* The command **Show Server File** can be used to view the file, that is executed on server when using the **Attach** mode. (For viewing the file that is used in **Launch** mode, the `debugger;` statement must be added in first line before calling **Show Server File**).
 
 ## Communication Ports
 
