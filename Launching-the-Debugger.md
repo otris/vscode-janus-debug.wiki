@@ -94,10 +94,6 @@ Not working:
 * **Step-Out** behaves like **Continue** at the moment.
 * **Step-In** arrow functions
 
-## require('portalScript')
-
-For now the debugger tells you that it cant't find the sources when you try to debug a script that is loaded using the `require(...)` statement in portal scripting. This will be resolved.
-
 ## Step through try/if blocks
 
 try/if-example:
@@ -123,6 +119,7 @@ for one step and then it continues the expected way. However, this last line is 
 
 * Always upload your script if you changed it in filesystem, or download it, if you changed it in DOCUMENTS Manager.
 * The command **Show Server File** can be used to view the file, that is executed on server when using the **Attach** mode. (For viewing the file that is used in **Launch** mode, the `debugger;` statement must be added in first line before calling **Show Server File**).
+* See also [Debugger Issues](https://github.com/otris/vscode-janus-debug/labels/debugger)
 
 ## Communication Ports
 
