@@ -71,16 +71,9 @@ This will be fixed (see [issue](https://github.com/otris/vscode-janus-debug/issu
 
 ## Encrypted scripts
 
-If you want to launch a script, the script must be decrypted on server. Imported scripts can be encrypted, as long as you don't want to step into them.
+* **Upload and Debug Script** with encrypted scripts only works with DOCUMENTS version 5.0d HF2 and with vscode-janus-debug version 1.0.24.
+* **Attach** works with encrypted scripts.
 
-If you used **Upload and Debug Script** for an encrypted script, you will probably have to restart VS Code (but not the server). This will be fixed soon.
-
-So it is recommended to simply set this flag in your settings for now:
-```
-"vscode-janus-debug.encryptionOnUpload": "never"
-```
-
-Attach should work for encrypted scripts.
 
 ## Commands
 
