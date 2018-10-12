@@ -87,6 +87,10 @@ Not working:
 * **Step-Out** behaves like **Continue** at the moment.
 * **Step-In** arrow functions
 
+## Columns
+
+Columns are not supported by the remote debugger. The remote debugger executes one line in one step.
+
 ## Step through try/if blocks
 
 try/if-example:
