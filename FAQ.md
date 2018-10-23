@@ -2,7 +2,6 @@
 
 ## Table of contents
 * [Debugger does not connect to the server: Can't switch to SSL](#debugger-does-not-connect-to-the-server-cant-switch-to-ssl)
-* [Why is there no IntelliSense support?](#why-is-there-no-intellisense-support)
 * [I cannot create a launch.json for JANUS / DOCUMENTS](#i-cannot-create-a-launchjson-for-janus--documents)
 * [How can I determine the DOCUMENTS version I installed?](#how-can-i-determine-the-documents-version-i-installed)
 
@@ -54,9 +53,6 @@ to
 or better add a rule above that line for the particular IP address range you connect from. Remember that this change makes any client communicate with this server without any transport layer security. You should not do this in a production environment.
 
 Some more background on this topic in this issue: https://github.com/otris/node-sds/issues/11.
-
-## Why is there no IntelliSense support?
-There is. Code completion (also known as IntelliSense) support currently has to be configured manually for each project. (Don't worry. This is easy :smile:). See [this article](https://github.com/otris/vscode-janus-debug/wiki/IntelliSense-for-PortalScripting) for more info.
 
 ## I cannot create a launch.json for JANUS / DOCUMENTS
 You have the extension installed and hit F5 or toggle the little gear icon in the Debug pane but you still won't get a `launch.json` that contains the `"type": "janus"` property? This is intended by the VS Code authors. Try to close all open text documents (especially for JavaScript files) and try again. This time it should work.
