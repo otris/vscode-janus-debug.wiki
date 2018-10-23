@@ -1,10 +1,12 @@
-See also the [debugger features](https://github.com/otris/vscode-janus-debug#debugger) in README.
+**See also the [debugger features](https://github.com/otris/vscode-janus-debug#debugger) in README.**
+
+<br>
 
 ## Getting Started
 
 The debugger operates in two modes, it can [launch](#launch) a script or [attach](#attach) to a script.
 
-## Configuration
+### Configuration
 
 You configure the modes with a [`.vscode/launch.json`](#launchjson) file in the root directory of your project. 
 * You can [create this file manually](#launchjson), or
@@ -23,23 +25,27 @@ debugger;
 ```
 Then upload and run the script using the [commands of the extension](https://github.com/otris/vscode-janus-debug/blob/master/README.md#commands). The script will be started and then it will be stopped at the `debugger;` statement. Now you can choose **Attach to Server** in the drop down menu to the right of the green **Start Debugging** button ([see here](https://code.visualstudio.com/docs/editor/debugging)). The debugger will attach and the script is still stopped at the `debugger;` statement.
 
-## Do not mix attach and launch when scripts are running
+<br>
+
+## Current state of the debugger
+
+### Do not mix attach and launch when scripts are running
 
 If you are not sure, if scripts are still running on your server, simply execute **Attach** and then **Conitinue** until the debugger tells you that `no context found to attach to`! If you get this message, there is no running script and you can start debugging using the mode of your choice.
 
 This will be fixed (see [issue](https://github.com/otris/vscode-janus-debug/issues/184)).
 
-## Require
+### Require
 
 Is tested for simple cases. Only using **Step In / Step Over** on the line that contains the `require` statement does not work. You must use **Breakpoints** and **Continue** for this line.
 
-## Encrypted scripts
+### Encrypted scripts
 
 * **Upload and Debug Script** with encrypted scripts only works with DOCUMENTS version 5.0d HF2 and with vscode-janus-debug version 1.0.24.
 * **Attach** works with encrypted scripts.
 
 
-## Commands
+### Commands
 
 Successfully tested:
 * **Step-Over** (for most cases)
@@ -52,11 +58,11 @@ Not working for now:
 * **Step-In** does not work with arrow functions. To step into an arrow function set a **Breakpoint** into the arrow function.
 * **Step-Over** does not work for lines that contain the `require` statement. Set a **Breakpoint** after the `require` statement and execute **Continue** at this line.
 
-## Columns
+### Columns
 
 Columns are not supported by the remote debugger. The remote debugger executes one line in one step.
 
-## Step through try/if blocks
+### Step through try/if blocks
 
 try/if-example:
 ```
@@ -77,14 +83,19 @@ var lastLine = 0 // ...
 ```
 for one step and then it continues the expected way. However, this last line is not really executed in that case. It just looks like that. So don't be confused. This will be fixed.
 
-## Hints
+### Additional Hints
 
 * Always upload your script if you changed it in filesystem, or download it, if you changed it in DOCUMENTS Manager.
 * When sources don't match, try using **Breakpoints** and **Continue**.
 * The command **Show Server File** can be used to view the file, that is executed on server when using the **Attach** mode. (For viewing the file that is used in **Launch** mode, the `debugger;` statement must be added in first line before calling **Show Server File**).
-* See also [Debugger Issues](https://github.com/otris/vscode-janus-debug/labels/debugger)
+* See also [Debugger Issues](https://github.com/otris/vscode-janus-debug/labels/debugger).
+* We welcome your feedback about your experiences with the debugger.
 
-## launch.json
+<br>
+
+## Additional Information
+
+### launch.json
 
 A typical launch.json for JANUS debugging looks like this:
 ```json
@@ -132,7 +143,7 @@ A typical launch.json for JANUS debugging looks like this:
 
 
 
-## Communication Ports
+### Communication Ports
 
 The debugger extension communicates via two ports with the DOCUMENTS server: The "applicationPort" and the "debuggerPort". Following picture illustrates this:
 
