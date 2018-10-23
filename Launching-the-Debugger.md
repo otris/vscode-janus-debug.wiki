@@ -21,7 +21,7 @@ Set the following statement somewhere in the script that you want to debug:
 ```
 debugger;
 ```
-Then upload and run the script using the [commands of the extension](https://github.com/otris/vscode-janus-debug/blob/master/README.md#commands). The script will be started and then it will be stopped at the `debugger;` statement. Now you can choose **Attach to Server** in the drop down menu to the right of the green **Start Debugging** button [see here](https://code.visualstudio.com/docs/editor/debugging). The debugger will attach and the script is still stopped at the `debugger;` statement.
+Then upload and run the script using the [commands of the extension](https://github.com/otris/vscode-janus-debug/blob/master/README.md#commands). The script will be started and then it will be stopped at the `debugger;` statement. Now you can choose **Attach to Server** in the drop down menu to the right of the green **Start Debugging** button ([see here](https://code.visualstudio.com/docs/editor/debugging)). The debugger will attach and the script is still stopped at the `debugger;` statement.
 
 ## Do not mix attach and launch when scripts are running
 
@@ -42,14 +42,15 @@ Is tested for simple cases. Only using **Step In / Step Over** on the line that 
 ## Commands
 
 Successfully tested:
-* **Next**
-* **Step-In** (except arrow functions)
+* **Step-Over** (for most cases)
+* **Step-In** (for most cases)
 * **Continue**
 * **Breakpoints**
 
-Not working:
-* **Step-Out** behaves like **Continue** at the moment.
-* **Step-In** arrow functions
+Not working for now:
+* **Step-Out**: behaves like **Continue** at the moment.
+* **Step-In** does not work with arrow functions. To step into an arrow function set a **Breakpoint** into the arrow function.
+* **Step-Over** does not work for lines that contain the `require` statement. Set a **Breakpoint** after the `require` statement and execute **Continue** at this line.
 
 ## Columns
 
