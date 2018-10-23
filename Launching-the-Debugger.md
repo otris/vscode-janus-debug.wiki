@@ -2,7 +2,13 @@ See also the [debugger features](https://github.com/otris/vscode-janus-debug#deb
 
 ## Getting Started
 
-The debugger operates in two modes, it can [launch](#launch) a script or [attach](#attach) to a script. You configure these modes with a `.vscode/launch.json` file in the root directory of your project.  You can [create this file manually](#launch-json), or VS Code will create one for you if it doesn't exist yet ([see here](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations)).
+The debugger operates in two modes, it can [launch](#launch) a script or [attach](#attach) to a script.
+
+## Configuration
+
+You configure the modes with a [`.vscode/launch.json`](#launchjson) file in the root directory of your project. 
+* You can [create this file manually](#launchjson), or
+* VS Code will create one, if it doesn't exist (see [VS Code User Guide](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations) and [JANUS Debugger FAQ](https://github.com/otris/vscode-janus-debug/wiki/FAQ#i-cannot-create-a-launchjson-for-janus--documents)).
 
 
 ### Launch
@@ -17,57 +23,15 @@ debugger;
 ```
 Then upload and run the script using the [commands of the extension](https://github.com/otris/vscode-janus-debug/blob/master/README.md#commands). The script will be started and then it will be stopped at the `debugger;` statement. Now you can choose **Attach to Server** in the drop down menu to the right of the green **Start Debugging** button [see here](https://code.visualstudio.com/docs/editor/debugging). The debugger will attach and the script is still stopped at the `debugger;` statement.
 
-## launch.json
-
-A typical launch.json for JANUS debugging looks like this:
-```json
-{
-  "version": "0.0.42",
-  "configurations": [
-    {
-      "name": "Launch Script on Server",
-      "request": "launch",
-      "type": "janus",
-      "script": "",
-      "username": "admin",
-      "password": "",
-      "principal": "relations",
-      "host": "localhost",
-      "applicationPort": 11000,
-      "debuggerPort": 8089,
-      "currentConfiguration": true,
-      "stopOnEntry": true,
-      "log": {
-      "fileName": "${workspaceRoot}/vscode-janus-debug-launch.log",
-      "logLevel": {
-        "default": "Debug"
-      }
-    },
-    "timeout": 6000
-    },
-    {
-      "name": "Attach to Server",
-      "request": "attach",
-      "type": "janus",
-      "host": "localhost",
-      "debuggerPort": 8089,
-      "log": {
-        "fileName": "${workspaceRoot}/vscode-janus-debug-attach.log",
-        "logLevel": {
-          "default": "Debug"
-        }
-      },
-      "timeout": 6000
-    }
-  ]
-}
-```
-
 ## Do not mix attach and launch when scripts are running
 
 If you are not sure, if scripts are still running on your server, simply execute **Attach** and then **Conitinue** until the debugger tells you that `no context found to attach to`! If you get this message, there is no running script and you can start debugging using the mode of your choice.
 
 This will be fixed (see [issue](https://github.com/otris/vscode-janus-debug/issues/184)).
+
+## Require
+
+Is tested for simple cases. Only using **Step In / Step Over** on the line that contains the `require` statement does not work. You must use **Breakpoints** and **Continue** for this line.
 
 ## Encrypted scripts
 
@@ -115,8 +79,57 @@ for one step and then it continues the expected way. However, this last line is 
 ## Hints
 
 * Always upload your script if you changed it in filesystem, or download it, if you changed it in DOCUMENTS Manager.
+* When sources don't match, try using **Breakpoints** and **Continue**.
 * The command **Show Server File** can be used to view the file, that is executed on server when using the **Attach** mode. (For viewing the file that is used in **Launch** mode, the `debugger;` statement must be added in first line before calling **Show Server File**).
 * See also [Debugger Issues](https://github.com/otris/vscode-janus-debug/labels/debugger)
+
+## launch.json
+
+A typical launch.json for JANUS debugging looks like this:
+```json
+{
+  "version": "0.0.42",
+  "configurations": [
+    {
+      "name": "Launch Script on Server",
+      "request": "launch",
+      "type": "janus",
+      "script": "",
+      "username": "admin",
+      "password": "",
+      "principal": "relations",
+      "host": "localhost",
+      "applicationPort": 11000,
+      "debuggerPort": 8089,
+      "currentConfiguration": true,
+      "stopOnEntry": true,
+      "log": {
+      "fileName": "${workspaceRoot}/vscode-janus-debug-launch.log",
+      "logLevel": {
+        "default": "Debug"
+      }
+    },
+    "timeout": 6000
+    },
+    {
+      "name": "Attach to Server",
+      "request": "attach",
+      "type": "janus",
+      "host": "localhost",
+      "debuggerPort": 8089,
+      "log": {
+        "fileName": "${workspaceRoot}/vscode-janus-debug-attach.log",
+        "logLevel": {
+          "default": "Debug"
+        }
+      },
+      "timeout": 6000
+    }
+  ]
+}
+```
+
+
 
 ## Communication Ports
 
