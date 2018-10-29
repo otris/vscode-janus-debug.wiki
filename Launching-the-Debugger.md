@@ -29,9 +29,11 @@ Then upload and run the script using the [commands of the extension](https://git
 
 ## Current state of the debugger
 
-### Do not mix attach and launch when scripts are running
+### Do not attach to a script that was started by using 'Upload and Debug Script'
 
-If you are not sure, if scripts are still running on your server, simply execute **Attach** and then **Conitinue** until the debugger tells you that `no context found to attach to`! If you get this message, there is no running script and you can start debugging using the mode of your choice.
+The source mapping will not work in this case.
+
+If you are not sure, if there are scripts running on your server, simply execute **Attach** and then **Conitinue** until the debugger tells you that `no context found to attach to`! If you get this message, there is no running script and you can start debugging using the mode of your choice.
 
 This will be fixed (see [issue](https://github.com/otris/vscode-janus-debug/issues/184)).
 
