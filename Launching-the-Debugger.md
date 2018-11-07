@@ -43,6 +43,10 @@ The debugger works best if only one script is running.
 * If there are multiple scripts with same name, you might get problems because you cannot be sure to which script you attach.
 * If there are multiple scripts with different names, you might run into a bug (see [issue](https://github.com/otris/vscode-janus-debug/issues/191))
 
+### Script Parameters
+
+You can see the values of script parameters if you add them to the **WATCH** window in VS Code Debug view (see [Readme](https://github.com/otris/vscode-janus-debug#debugger)).
+
 ### Require
 
 Is tested for simple cases. Only using **Step In / Step Over** on the line that contains the `require` statement does not work. You must use **Breakpoints** and **Continue** for this line.
