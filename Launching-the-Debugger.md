@@ -45,7 +45,7 @@ The debugger works best if only one script is running.
 
 ### Script Parameters
 
-You can see the values of script parameters if you add them to the **WATCH** window in VS Code Debug view (see [Readme](https://github.com/otris/vscode-janus-debug#debugger)).
+You can see the values of script parameters if you add them to the **WATCH** section of the VS Code Debug View (see [Readme](https://github.com/otris/vscode-janus-debug#debugger)).
 
 ### Require
 
