@@ -37,13 +37,6 @@ If you are not sure, if there are scripts running on your server, simply execute
 
 This will be fixed (see [issue](https://github.com/otris/vscode-janus-debug/issues/184)).
 
-### Multiple running scripts
-
-The debugger works best if only one script is running.
-* If there are multiple scripts with same name, you might get problems because you cannot be sure to which script you attach.
-* If there are multiple scripts with different names, you might run into a bug (see [issue](https://github.com/otris/vscode-janus-debug/issues/191))
-* For this reason, it's recommended to set `$NoJobs 1` in `documents.ini`.
-
 ### Script Parameters
 
 You can see the values of script parameters if you add them to the **WATCH** section of the VS Code Debug View (see [Readme](https://github.com/otris/vscode-janus-debug#debugger)).
