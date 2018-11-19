@@ -23,7 +23,7 @@ Set the following statement somewhere in the script that you want to debug:
 ```
 debugger;
 ```
-Then upload and run the script using the [commands of the extension](https://github.com/otris/vscode-janus-debug/blob/master/README.md#commands). The script will be started and then it will be stopped at the `debugger;` statement. Now you can choose **Attach to Server** in the drop down menu to the right of the green **Start Debugging** button ([see here](https://code.visualstudio.com/docs/editor/debugging)). The debugger will attach and the script is still stopped at the `debugger;` statement.
+Then upload and run the script using the [commands of the extension](https://github.com/otris/vscode-janus-debug/blob/master/README.md#commands). The script will be started and then it will be paused at the `debugger;` statement. Now you can choose **Attach to Server** in the drop down menu to the right of the green **Start Debugging** button ([see here](https://code.visualstudio.com/docs/editor/debugging)). The debugger will attach and the script is still paused at the `debugger;` statement.
 
 <br>
 
