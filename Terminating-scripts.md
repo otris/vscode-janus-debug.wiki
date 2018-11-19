@@ -9,4 +9,4 @@ If there are more than one script running on your server and you choose **Attach
 * When you press the **disconnect** button in debugger and the script is in pause state, the script will be terminated.
 
 ## Terminating arbitrary scripts
-You can use the debugger to terminate an arbitrary runnig scrpt on your server by combining the flags [breakOnAttach](https://github.com/otris/vscode-janus-debug/wiki/Launching-the-Debugger#attach-without-debugger-statement) with [terminateOnDisconnect](https://github.com/otris/vscode-janus-debug/wiki/_new#terminating-attached-script).
+You can use the debugger to terminate an arbitrary runnig scrpt on your server by combining the flags [breakOnAttach](https://github.com/otris/vscode-janus-debug/wiki/Launching-the-Debugger#without-debugger-statement) with [terminateOnDisconnect](https://github.com/otris/vscode-janus-debug/wiki/_new#terminating-attached-script).
