@@ -29,7 +29,10 @@ Then upload and run the script using the [commands of the extension](https://git
 
 #### Without debugger statement
 
-You can attach to arbitrary scripts that are running on your server. If you before set `breakOnAttach: true` in the attach configuration of your `launch.json` the debugger will pause the script immediately after attaching it.
+You can attach to arbitrary scripts that are running on your server.
+* If **breakOnAttach** is set to `true` in the attach configuration of your `launch.json`, the debugger will pause a script immediately after attaching to it.
+* You also can simply set a breakpoint after or before attaching to it.
+* The **pause** button doesn't work after attaching to a script. This is very likely a problem in VS Code.
 
 ### Terminating scripts
 
