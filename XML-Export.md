@@ -2,7 +2,7 @@
 
 To generate the XML of portal scripts or file types, perform the following steps.
 1. Press **F1**
-2. Type **documents xml**
+2. Type **doc xml**
 3. Select command **DOCUMENTS: Export XML**
 4. Select the class name (**DlcFileType** or **PortalScript**)
 5. You will see a list of all available names and additional the entries
