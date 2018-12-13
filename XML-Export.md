@@ -15,10 +15,11 @@ To generate the XML of portal scripts or file types, perform the following steps
     * if your JSON file contains more than one array, you can select one of them in next step (in example ths is `ftList1` and `ftList2`)
 7. The generated file(s) will be written to the subfolder `fileTypes` or `portalScripts` of your workspace folder.
 
-Limitations:
+### Limitations
 * Templates files in file types are not downloaded yet.
 * Folder names cannot be changed yet.
 
+### Issues
 See [Issue 86](https://github.com/otris/vscode-janus-debug/issues/86).
 
 ## Example JSON File
