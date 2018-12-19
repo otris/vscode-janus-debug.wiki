@@ -1,4 +1,4 @@
-## XML Export
+## Export XML (general)
 
 To generate the XML of portal scripts or file types, perform the following steps.
 1. Press **F1**
@@ -15,11 +15,17 @@ To generate the XML of portal scripts or file types, perform the following steps
     * if your JSON file contains more than one array, you can select one of them in next step (in example ths is `ftList1` and `ftList2`)
 7. The generated file(s) will be written to the subfolder `fileTypes` or `portalScripts` of your workspace folder.
 
-### Limitations
-* Templates files in file types are not downloaded yet.
-* Folder names cannot be changed yet.
+## Upload and Export active script
 
-### Issues
+Ehe current active file in VS Code can be uploaded and exported at once by executing the following steps.
+
+1. Press **F1**
+2. Type **doc xml**
+3. Select command **DOCUMENTS: Upload Script and Export XML**
+4. The current active script in VS Code will be uploaded and the XML export wil be written to subfolder `portalScripts`.
+
+
+## Issues
 See [Issue 86](https://github.com/otris/vscode-janus-debug/issues/86).
 
 ## Example JSON File
