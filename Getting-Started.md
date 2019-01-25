@@ -1,9 +1,5 @@
 # Installation
-1. Open VS Code and select the Extensions icon in the **Activity Bar** on the left side.
-2. Type 'otris' into the search box.
-3. Click the **Install** button and then the **Reload** button.
-4. For detailed information see [Browse and install extensions](https://code.visualstudio.com/docs/editor/extension-gallery#_browse-and-install-extensions)
-Click [here](vscode:extension/otris-software.vscode-janus-debug) [there](/vscode:extension/otris-software.vscode-janus-debug)
+Click [here](https://marketplace.visualstudio.com/items?itemName=otris-software.vscode-janus-debug) to visit the VS Code Marketplace or search for `otris` in the [VS Code Extension Browser](https://code.visualstudio.com/docs/editor/extension-gallery#_browse-and-install-extensions).
 
 ![](img/InstallExtension.png)
 
