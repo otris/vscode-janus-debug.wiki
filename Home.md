@@ -1,1 +1,1 @@
-**The project was moved to [GitLab](https://gitlab.otris.de/tools/vscode-janus-debug/wikis).**
+**This project was moved! See [Wiki on GitLab](https://gitlab.otris.de/tools/vscode-janus-debug/wikis).**
